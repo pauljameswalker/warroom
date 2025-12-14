@@ -1,0 +1,43 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir /s \"C:\\Users\\paul.walker\\Documents\\GitHub\\warroom\")",
+      "Bash(powershell -Command \"Get-ChildItem -Force -Recurse | Select-Object FullName, PSIsContainer\")",
+      "Bash(dir \"C:\\Users\\paul.walker\\Documents\\GitHub\\warroom\")",
+      "WebSearch",
+      "Bash(npm install:*)",
+      "Bash(npm run dev:server:*)",
+      "Bash(timeout 8 npm run dev:server)",
+      "Bash(powershell -Command:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(taskkill:*)",
+      "Bash(cmd.exe /c \"taskkill /PID 39504 /F\")",
+      "Bash(curl:*)",
+      "Bash(cmd.exe /c \"cd /d C:\\Users\\paul.walker\\Documents\\GitHub\\warroom\\apps\\client && start /b npm run dev\")",
+      "Bash(cmd.exe /c \"cd /d C:\\Users\\paul.walker\\Documents\\GitHub\\warroom\\apps\\server && start /b npm run dev\")",
+      "Bash(npm run build:*)",
+      "Bash(cmd.exe /c \"cd /d C:\\Users\\paul.walker\\Documents\\GitHub\\warroom\\packages\\shared && npm run build\")",
+      "Bash(cmd.exe /c \"cd /d C:\\Users\\paul.walker\\Documents\\GitHub\\warroom\\packages\\shared && npm run typecheck\")",
+      "Bash(cmd.exe /c \"cd /d C:\\Users\\paul.walker\\Documents\\GitHub\\warroom\\apps\\client && npx tsc --noEmit 2>&1 | head -30\")",
+      "Bash(cmd.exe /c \"cd /d C:\\Users\\paul.walker\\Documents\\GitHub\\warroom\\apps\\server && npx tsc --noEmit 2>&1 | head -30\")",
+      "Bash(cmd.exe /c \"netstat -ano | findstr :3001\")",
+      "Bash(cmd.exe /c \"netstat -ano | findstr :5173\")",
+      "Bash(cmd.exe /c \"cd /d C:\\Users\\paul.walker\\Documents\\GitHub\\warroom\\apps\\client && npx tsc --noEmit 2>&1 | findstr /i error | head -10\")",
+      "Bash(dir:*)",
+      "Bash(cmd.exe /c \"cd /d C:\\Users\\paul.walker\\Documents\\GitHub\\warroom\\apps\\client && npx tsc --noEmit 2>&1 | findstr /i /c:\"\"Arena\"\" /c:\"\"error TS2\"\"\")",
+      "Bash(cmd.exe /c \"cd /d C:\\Users\\paul.walker\\Documents\\GitHub\\warroom\\apps\\client && npx tsc --noEmit 2>&1 | findstr /i Arena\")",
+      "Bash(cmd.exe /c \"cd /d C:\\Users\\paul.walker\\Documents\\GitHub\\warroom\\apps\\client && npx tsc --noEmit 2>&1 | findstr /i /c:\"\"error TS2\"\" | head -10\")",
+      "Bash(cmd.exe /c \"cd /d C:\\Users\\paul.walker\\Documents\\GitHub\\warroom\\apps\\server && npx tsc --noEmit 2>&1 | findstr /i turnManager\")",
+      "Bash(cmd.exe /c \"cd /d C:\\Users\\paul.walker\\Documents\\GitHub\\warroom\\apps\\client && npx tsc --noEmit 2>&1 | findstr /i Home\")",
+      "Bash(cmd.exe /c \"cd /d C:\\Users\\paul.walker\\Documents\\GitHub\\warroom && git status\")",
+      "Bash(cmd.exe /c \"cd /d C:\\Users\\paul.walker\\Documents\\GitHub\\warroom && git init\")",
+      "Bash(cmd.exe /c \"cd /d C:\\Users\\paul.walker\\Documents\\GitHub\\warroom && git add -A && git status\")",
+      "Bash(cmd.exe /c \"cd /d C:\\Users\\paul.walker\\Documents\\GitHub\\warroom && del /f nul 2>nul & dir /b nul 2>nul\")",
+      "Bash(cmd.exe /c \"cd /d C:\\Users\\paul.walker\\Documents\\GitHub\\warroom && git add apps packages .gitignore README.md .env.example package.json package-lock.json tsconfig.json ai-debate-arena-prompt.md .claude 2>&1\")",
+      "Bash(cmd.exe /c \"cd /d C:\\Users\\paul.walker\\Documents\\GitHub\\warroom && dir /b\")",
+      "Bash(cmd.exe /c \"cd /d C:\\Users\\paul.walker\\Documents\\GitHub\\warroom && powershell -Command \"\"Remove-Item -Path ''\\?\\C:\\Users\\paul.walker\\Documents\\GitHub\\warroom\\nul'' -Force\"\" 2>&1\")",
+      "Bash(cmd.exe /c \"cd /d C:\\Users\\paul.walker\\Documents\\GitHub\\warroom && git add apps packages .gitignore README.md .env.example package.json package-lock.json ai-debate-arena-prompt.md .claude\")"
+    ]
+  }
+}
